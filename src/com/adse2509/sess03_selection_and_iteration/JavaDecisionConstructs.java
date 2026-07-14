@@ -137,6 +137,9 @@ public class JavaDecisionConstructs
                 System.out.println("\n" + difficulty +"\nSeriously, didn't sign up for this!!");
         }
         
+        // Close the output stream
+        sc.close();
+        
         
     }
     
